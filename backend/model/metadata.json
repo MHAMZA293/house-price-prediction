@@ -1,0 +1,37 @@
+{
+  "model_name": "LinearRegression",
+  "uses_scaler": true,
+  "feature_columns": [
+    "area",
+    "bedrooms",
+    "bathrooms",
+    "stories",
+    "mainroad",
+    "guestroom",
+    "basement",
+    "hotwaterheating",
+    "airconditioning",
+    "parking",
+    "prefarea",
+    "furnishingstatus_semi-furnished",
+    "furnishingstatus_unfurnished"
+  ],
+  "binary_columns": [
+    "mainroad",
+    "guestroom",
+    "basement",
+    "hotwaterheating",
+    "airconditioning",
+    "prefarea"
+  ],
+  "furnishing_categories": [
+    "furnished",
+    "semi-furnished",
+    "unfurnished"
+  ],
+  "metrics": {
+    "r2": 0.9139669341084017,
+    "mae": 281150.93507077324,
+    "rmse": 351673.9438872517
+  }
+}
