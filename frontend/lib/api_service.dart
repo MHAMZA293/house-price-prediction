@@ -11,7 +11,11 @@ import 'package:http/http.dart' as http;
 class ApiConfig {
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
+<<<<<<< HEAD
     defaultValue: 'http://127.0.0.1:5000',
+=======
+    defaultValue: 'http://10.0.2.2:5000',
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
   );
 }
 

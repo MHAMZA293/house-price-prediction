@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ==========================================
 # Python
 # ==========================================
@@ -93,3 +94,32 @@ Thumbs.db
 # ==========================================
 
 *.orig
+=======
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# ML Models (optional)
+backend/model/*.joblib
+
+# Flutter
+frontend/.dart_tool/
+frontend/.packages
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+
+# Android
+frontend/android/.gradle/
+
+# iOS
+frontend/ios/Pods/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e

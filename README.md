@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # House Price Predictor
@@ -85,10 +86,50 @@ https://www.kaggle.com/datasets/yasserh/housing-prices-dataset
 - HTTP Package
 - Flask REST API
 - Python
+=======
+# 📱 House Price Predictor (Flutter)
+
+A modern Flutter application that predicts house prices using a Machine Learning model served through a Flask REST API.
+
+The app allows users to enter house details such as area, bedrooms, bathrooms, parking, and furnishing status, then sends the data to the backend and displays the predicted house price.
+
+---
+
+# ✨ Features
+
+- 🏠 Predict house prices in seconds
+- 🤖 Machine Learning powered predictions
+- 🎨 Material Design interface
+- 🌐 REST API integration
+- 📱 Responsive Flutter UI
+- ⚡ Fast prediction results
+- 💻 Cross-platform support (Android, iOS, Windows, macOS, Linux, Web)
+
+---
+
+# 📱 Screenshots
+
+> Add screenshots here.
+
+| Home Screen | Prediction Result |
+|-------------|-------------------|
+| *(Add Image)* | *(Add Image)* |
+
+---
+
+# 🛠 Tech Stack
+
+- Flutter
+- Dart
+- Material Design
+- HTTP Package
+- Flask REST API
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 - scikit-learn
 
 ---
 
+<<<<<<< HEAD
 ## Project Structure
 
 ```text
@@ -97,6 +138,15 @@ frontend/
 ├── lib/
 │   ├── main.dart
 │   ├── api_service.dart
+=======
+# 📁 Project Structure
+
+```text
+frontend/
+│── lib/
+│   ├── main.dart          # UI
+│   ├── api_service.dart   # HTTP client
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 │
 ├── pubspec.yaml
 └── README.md
@@ -104,6 +154,7 @@ frontend/
 
 ---
 
+<<<<<<< HEAD
 ## Screenshots
 
 Add screenshots of your application here.
@@ -117,17 +168,27 @@ Add screenshots of your application here.
 ## Installation
 
 Clone the repository.
+=======
+# ⚙️ Setup
+
+Clone the repository
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ```bash
 git clone <repository-url>
 ```
 
+<<<<<<< HEAD
 Navigate to the frontend directory.
+=======
+Move into the frontend directory
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ```bash
 cd frontend
 ```
 
+<<<<<<< HEAD
 Generate Flutter platform folders.
 
 ```bash
@@ -135,6 +196,15 @@ flutter create .
 ```
 
 Install dependencies.
+=======
+Generate Flutter platform folders
+
+```bash
+flutter create . --org com.yourname --project-name house_price_predictor
+```
+
+Install dependencies
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ```bash
 flutter pub get
@@ -142,9 +212,15 @@ flutter pub get
 
 ---
 
+<<<<<<< HEAD
 ## Configure Backend API
 
 The application reads the backend URL using the `API_BASE_URL` environment variable.
+=======
+# 🌐 Configure Backend API
+
+The application uses the `API_BASE_URL` environment variable.
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ### Android Emulator
 
@@ -152,18 +228,27 @@ The application reads the backend URL using the `API_BASE_URL` environment varia
 flutter run --dart-define=API_BASE_URL=http://10.0.2.2:5000
 ```
 
+<<<<<<< HEAD
 ### Windows / macOS / Linux / Web / iOS Simulator
+=======
+### Desktop / Web / iOS Simulator
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ```bash
 flutter run --dart-define=API_BASE_URL=http://127.0.0.1:5000
 ```
 
+<<<<<<< HEAD
 ### Production
+=======
+### Production (Render)
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ```bash
 flutter run --dart-define=API_BASE_URL=https://your-api.onrender.com
 ```
 
+<<<<<<< HEAD
 The same variable can be used when building release versions.
 
 ---
@@ -176,10 +261,31 @@ The Flutter application communicates with the following REST endpoints.
 |---------|----------|-------------|
 | GET | `/health` | API health check |
 | GET | `/metadata` | Retrieve model information |
+=======
+The same flag can be used with:
+
+```bash
+flutter build apk
+flutter build web
+flutter build windows
+```
+
+---
+
+# 🔗 Backend API
+
+The app communicates with the following REST endpoints:
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/health` | API status |
+| GET | `/metadata` | Model information |
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 | POST | `/predict` | Predict house price |
 
 ---
 
+<<<<<<< HEAD
 ## Android Local Testing
 
 If testing against a local HTTP server, enable cleartext traffic by adding the following attribute inside the `<application>` tag in:
@@ -187,16 +293,34 @@ If testing against a local HTTP server, enable cleartext traffic by adding the f
 ```text
 android/app/src/main/AndroidManifest.xml
 ```
+=======
+# 📱 Android Local Testing
+
+When using a local HTTP backend, enable cleartext traffic by adding:
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ```xml
 android:usesCleartextTraffic="true"
 ```
 
+<<<<<<< HEAD
+=======
+inside the `<application>` tag of:
+
+```text
+android/app/src/main/AndroidManifest.xml
+```
+
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 Remove this when deploying with HTTPS.
 
 ---
 
+<<<<<<< HEAD
 ## Running the Application
+=======
+# ▶️ Run the App
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ```bash
 flutter pub get
@@ -207,7 +331,11 @@ flutter run \
 
 ---
 
+<<<<<<< HEAD
 ## Building a Release
+=======
+# 🚀 Build Release
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 ### Android APK
 
@@ -224,6 +352,7 @@ build/app/outputs/flutter-apk/app-release.apk
 
 ---
 
+<<<<<<< HEAD
 ## Supported Platforms
 
 | Platform | Support |
@@ -249,11 +378,26 @@ build/app/outputs/flutter-apk/app-release.apk
 ---
 
 ## License
+=======
+# 🌍 Supported Platforms
+
+- ✅ Android
+- ✅ iOS
+- ✅ Windows
+- ✅ macOS
+- ✅ Linux
+- ✅ Web
+
+---
+
+# 📄 License
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
 
 This project is licensed under the MIT License.
 
 ---
 
+<<<<<<< HEAD
 ## Author
 
 **Muhammad Hamza**
@@ -265,3 +409,14 @@ University of Engineering and Technology (UET) Mardan
 GitHub
 
 https://github.com/MHAMZA293
+=======
+# 👨‍💻 Author
+
+**Hamza Khan**
+
+BS Computer Science (Honors)
+
+UET Mardan
+
+GitHub: https://github.com/MHAMZA293
+>>>>>>> 445793ed9186bb9761178a315a408dab2ea8f48e
