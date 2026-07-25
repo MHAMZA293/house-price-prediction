@@ -1,0 +1,38 @@
+{
+    "model_name": "LinearRegression",
+    "features": [
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "stories",
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "parking",
+        "prefarea",
+        "furnishingstatus"
+    ],
+    "categorical_features": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea",
+        "furnishingstatus"
+    ],
+    "numeric_features": [
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "stories",
+        "parking"
+    ],
+    "metrics": {
+        "r2": 0.9139669341084016,
+        "mae": 281150.9350707738,
+        "rmse": 351673.943887252
+    }
+}
